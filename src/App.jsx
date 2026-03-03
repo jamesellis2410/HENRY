@@ -12,54 +12,153 @@ const C = {
 };
 
 const INITIAL_ITEMS = [
-  { id:"01", room:"kitchen", topic:"joinery layouts", threads:[{author:"client",lines:["Bench height: 930mm.","West side layout (total 4400mm): 550 drawers (2 pot) · 600 oven · 600 oven · 550 drawers · 600 dishwasher · 900 (1.5 sink) · 600 bin.","No handles preferred. Bin drawer to be power open (Blum Servo Drive).","Island — drawers on western side (total 2400mm): 3 × 800mm drawer banks. Heights to be sent to Tina & Stu.","Top drawer opening: minimum 125mm (100mm usable) — 100mm opening found too shallow.","Eastern side of island arrangement is OK.","Hanging rail and shelf over western wall — to be confirmed."],images:[]}] },
-  { id:"02", room:"kitchen", topic:"appliances", threads:[{author:"client",lines:["2 × 600mm ovens (1 steam + 1 conventional). Cleaning function, not pyrolytic.","Cooktop: approximately 800mm.","Fridge: Fisher & Paykel RF610A — 940mm on drawing is OK.","Rangehood: to be discussed. Dual duct with laundry?","Microwave in pantry: Panasonic NN-ST75LBQPQ or similar (600W × 533D × 395H mm)."],images:[]}] },
-  { id:"03", room:"kitchen", topic:"finishes", threads:[{author:"client",lines:["Timber: Australian species, medium tone — Spotted Gum, Sassafras, Blackwood or Tasmanian Oak. Subtle grain preferred.","Stainless steel benchtops acceptable on western side.","Splashback: prefer not too high if stainless.","Island top: undecided, not stainless."],images:[]}] },
-  { id:"04", room:"kitchen", topic:"rubbish bin", threads:[{author:"client",lines:["Hailo Euro Cargo ST60 — allows rubbish, recycling and compost off bench/floor."],images:[]}] },
-  { id:"05", room:"kitchen", topic:"general comments", threads:[{author:"client",lines:["What is the vision for the western wall with no wall cabinets or shelves?","Like the long light over island. Powerpoints required to island.","Tina has photo of preferred colour for internal appliance cupboard.","Flexible shelving in pantry — confirm how shelves are secured and load capacity.","Space for wine in pantry (1–2 dozen). Island shelf: 600mm may be too deep — consider wine rack at end (2 bottles wide).","Small step ladder to hang on southern pantry wall — confirm under-stair storage door works.","Tea towel rail: wall between kitchen and pantry."],images:[]}] },
-  { id:"06", room:"living room", topic:"joinery layouts", threads:[{author:"client",lines:["Looks good so far.","Need detail of shelves in storage cupboard.","Curtains on doors?"],images:[]}] },
-  { id:"07", room:"living room", topic:"finishes", threads:[{author:"client",lines:["Feature finish behind TV agreed — tile or contrast panelling preferred. No to timber slats."],images:[]}] },
-  { id:"08", room:"living room", topic:"general comments", threads:[{author:"client",lines:["Will the area under the TV be strong and deep enough to sit on?","How does W16 on the south wall open — reads as 3m off FFL?"],images:[]}] },
-  { id:"09", room:"laundry", topic:"joinery layouts", threads:[{author:"client",lines:["Cupboard to include: ironing board, clothes bin, broom, stick vacuum.","Dark green colour preferred.","Confirm shirt hanging distance."],images:[]}] },
-  { id:"10", room:"laundry", topic:"appliances", threads:[{author:"client",lines:["2 appliances side-by-side — 620mm internal width each.","Intend to keep current washing machine (model/size to be advised).","Ceramic sink (plain finish), approximately 650–750mm.","Happy with bench-mounted taps."],images:[]}] },
-  { id:"11", room:"laundry", topic:"general comments", threads:[{author:"client",lines:["JE to test door placement to ensure cupboards open freely.","Happy with deep colour tile — prefer colour other than brown."],images:[]}] },
-  { id:"12", room:"hallway — ground floor", topic:"finishes", threads:[{author:"client",lines:["Would consider natural stone, large format, rough finish — could extend to courtyard."],images:[]}] },
-  { id:"13", room:"hallway — ground floor", topic:"general comments", threads:[{author:"client",lines:["Low-level lighting preferred, in same style as stairs."],images:[]}] },
-  { id:"14", room:"wc / shower", topic:"general comments", threads:[{author:"client",lines:["Deep colour tile — prefer colour other than brown (e.g. earthy red, green).","Move mixer to west wall (south end) for third-party temperature control.","Smooth hose on hand shower. No diverter — 2 mixers.","Hand shower to move into shower area."],images:[]}] },
-  { id:"15", room:"main bedroom", topic:"joinery layouts", threads:[{author:"client",lines:["Discuss increasing wardrobe height and alignment with door and shelf.","Hanging rail height: 1800–1900mm (current long hanging too short for maxi dresses).","Prefer centre hanging with drawers at each end.","Hanging length minimum 1m — confirm. Add storage over height."],images:[]}] },
-  { id:"16", room:"main bedroom", topic:"finishes", threads:[{author:"client",lines:["Unsure about concrete flooring — discussion required around balance of timber.","If cork (grey) → timber joinery. If timber flooring → wardrobe is white."],images:[]}] },
-  { id:"17", room:"ensuite", topic:"joinery layouts", threads:[{author:"client",lines:["Last door near toilet does not need to be a mirror.","Size and type of vanity to be discussed."],images:[]}] },
-  { id:"18", room:"ensuite", topic:"finishes & courtyard", threads:[{author:"client",lines:["Brief: sustainable, not too much grout. Brushed nickel tapware.","Rough floor to shower — possibly stone.","Outdoor courtyard: thinking Japanese-style landscaping."],images:[]}] },
-  { id:"19", room:"rumpus", topic:"finishes & general", threads:[{author:"client",lines:["Simple stainless benchtop — consider welded-in sink for seamless finish.","JE to update sliding doors between garage and rumpus to allow bike storage."],images:[]}] },
-  { id:"20", room:"garage", topic:"joinery layouts", threads:[{author:"client",lines:["Happy with south-east corner cupboard.","Removing fixed workbench from south-west corner — flexible area for bikes, freezer or free-standing bench.","Bracket shelves on eastern wall for ladders etc — layout subject to solar system size.","Long items: ladder, painting plank, trestles, sailboard. Eli to install — add to schedule."],images:[]}] },
-  { id:"21", room:"garage", topic:"general comments", threads:[{author:"client",lines:["JE to update sliding doors between garage and rumpus to allow bike storage."],images:[]}] },
-  { id:"22", room:"study", topic:"joinery layouts", threads:[{author:"client",lines:["Shelving not required.","Existing cupboard to be reused (1380W × 500D × 2060H mm).","Placement of desk drawers is good."],images:[]}] },
-  { id:"23", room:"study", topic:"general comments", threads:[{author:"client",lines:["Ventilation of study to be addressed."],images:[]}] },
-  { id:"24", room:"courtyard", topic:"general comments", threads:[{author:"client",lines:["Happy with current direction — will depend on landscaping choices."],images:[]}] },
-  { id:"25", room:"outdoor room", topic:"joinery & finishes", threads:[{author:"client",lines:["Concrete top with timber slats considered (as seen at HIA centre).","Barbecue: Heatlie Island Gourmet Elite 850mm — flat plate 316 stainless, Australian made."],images:[]}] },
-  { id:"26", room:"staircase", topic:"finishes", threads:[{author:"client",lines:["Baby/dog gate required.","Clothes bin to hallway joinery."],images:[]}] },
-  { id:"27", room:"bathroom", topic:"finishes", threads:[{author:"client",lines:["Still to be confirmed."],images:[]}] },
-  { id:"28", room:"beds 2, 3 & 4", topic:"joinery layouts", threads:[{author:"client",lines:["Similar to Bed 1. Need more detail but generally happy with the amount of space."],images:[]}] },
-  { id:"29", room:"upstairs hallway", topic:"general comments", threads:[{author:"client",lines:["Low-level lighting preferred, in same style as stairs."],images:[]}] },
+  // kitchen
+  { id:"01", room:"kitchen", topic:"joinery layouts", threads:[
+    {author:"leaven",lines:["Are you happy with the arrangement of where things are in the kitchen? More or less drawers etc."],images:[]},
+    {author:"client",lines:["Minimising / mitigating hard to reach corner cupboards."],images:[]},
+  ]},
+  { id:"02", room:"kitchen", topic:"appliances", threads:[
+    {author:"leaven",lines:["Don't need to know exact models now but want to know sizing e.g. standard size cooktop (induction) and underbench oven is enough detail."],images:[]},
+    {author:"client",lines:["Pretty open to 900mm cook top and under bench oven."],images:[]},
+  ]},
+  { id:"03", room:"kitchen", topic:"finishes", threads:[
+    {author:"leaven",lines:["Is there a brief for the timber finishes? I'm thinking Australian species medium tone (not dark or light) to match in with existing detailing."],images:[]},
+    {author:"client",lines:["Medium tone timber brick, tiles and natural materials. Potential for laminex bench top. Terracotta, pastel pink eucalyptus/sage green, mustard."],images:[]},
+  ]},
+  { id:"04", room:"kitchen", topic:"lighting", threads:[
+    {author:"client",lines:["Prefer not down lights. Wall lights need to manage showing up imperfections of old plaster. Floor / low lights are nice."],images:[]},
+  ]},
+  { id:"05", room:"kitchen", topic:"hardware specifics", threads:[
+    {author:"leaven",lines:["Handles, tapware, mechanisms etc."],images:[]},
+    {author:"client",lines:["Brass or brushed silver."],images:[]},
+  ]},
+  { id:"06", room:"kitchen", topic:"general comments", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  // sitting / cosy
+  { id:"07", room:"sitting / cosy", topic:"joinery layouts", threads:[
+    {author:"leaven",lines:["Storage under?"],images:[]},
+    {author:"client",lines:["Potentially a place for sideboard, and art work. Already lots of places to sit and area of cost saving. Need to rethink use of this area."],images:[]},
+  ]},
+  { id:"08", room:"sitting / cosy", topic:"finishes", threads:[
+    {author:"leaven",lines:["Upholstered?"],images:[]},
+  ]},
+  { id:"09", room:"sitting / cosy", topic:"lighting", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  { id:"10", room:"sitting / cosy", topic:"hardware specifics", threads:[
+    {author:"leaven",lines:["Handles, tapware, mechanisms etc."],images:[]},
+  ]},
+  { id:"11", room:"sitting / cosy", topic:"general comments", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  // study / dining room
+  { id:"12", room:"study / dining room", topic:"joinery layouts", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  { id:"13", room:"study / dining room", topic:"finishes", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  { id:"14", room:"study / dining room", topic:"lighting", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  { id:"15", room:"study / dining room", topic:"hardware specifics", threads:[
+    {author:"leaven",lines:["Handles, tapware, mechanisms etc."],images:[]},
+  ]},
+  { id:"16", room:"study / dining room", topic:"general comments", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  // bathroom
+  { id:"17", room:"bathroom", topic:"joinery layouts", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  { id:"18", room:"bathroom", topic:"finishes", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  { id:"19", room:"bathroom", topic:"lighting", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  { id:"20", room:"bathroom", topic:"hardware specifics", threads:[
+    {author:"leaven",lines:["Handles, tapware, mechanisms etc."],images:[]},
+  ]},
+  { id:"21", room:"bathroom", topic:"general comments", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  // ensuite & outdoor bath
+  { id:"22", room:"ensuite & outdoor bath", topic:"joinery layouts", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  { id:"23", room:"ensuite & outdoor bath", topic:"finishes", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  { id:"24", room:"ensuite & outdoor bath", topic:"lighting", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  { id:"25", room:"ensuite & outdoor bath", topic:"hardware specifics", threads:[
+    {author:"leaven",lines:["Handles, tapware, mechanisms etc."],images:[]},
+  ]},
+  { id:"26", room:"ensuite & outdoor bath", topic:"general comments", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  // main bed (bed 1)
+  { id:"27", room:"main bed (bed 1)", topic:"joinery layouts", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  { id:"28", room:"main bed (bed 1)", topic:"finishes", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  { id:"29", room:"main bed (bed 1)", topic:"lighting", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  { id:"30", room:"main bed (bed 1)", topic:"hardware specifics", threads:[
+    {author:"leaven",lines:["Handles, tapware, mechanisms etc."],images:[]},
+  ]},
+  { id:"31", room:"main bed (bed 1)", topic:"general comments", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  // beds 2 & 3
+  { id:"32", room:"beds 2 & 3", topic:"joinery layouts", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  { id:"33", room:"beds 2 & 3", topic:"finishes", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  { id:"34", room:"beds 2 & 3", topic:"lighting", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  { id:"35", room:"beds 2 & 3", topic:"hardware specifics", threads:[
+    {author:"leaven",lines:["Handles, tapware, mechanisms etc."],images:[]},
+  ]},
+  { id:"36", room:"beds 2 & 3", topic:"general comments", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  // outdoor room
+  { id:"37", room:"outdoor room", topic:"joinery layouts", threads:[
+    {author:"leaven",lines:["Are you happy with the arrangement of where things are?"],images:[]},
+  ]},
+  { id:"38", room:"outdoor room", topic:"finishes", threads:[
+    {author:"leaven",lines:["Simple stainless benchtop. Maybe we weld in sink so it is seamless and clean."],images:[]},
+  ]},
+  { id:"39", room:"outdoor room", topic:"lighting", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
+  { id:"40", room:"outdoor room", topic:"hardware specifics", threads:[
+    {author:"leaven",lines:["Handles, tapware, mechanisms etc."],images:[]},
+  ]},
+  { id:"41", room:"outdoor room", topic:"general comments", threads:[
+    {author:"client",lines:[""],images:[]},
+  ]},
 ];
 
 const INITIAL_SECTIONS = [
-  { heading:"kitchen", ids:["01","02","03","04","05"] },
-  { heading:"living room", ids:["06","07","08"] },
-  { heading:"laundry", ids:["09","10","11"] },
-  { heading:"hallway — ground floor", ids:["12","13"] },
-  { heading:"wc / shower", ids:["14"] },
-  { heading:"main bedroom", ids:["15","16"] },
-  { heading:"ensuite", ids:["17","18"] },
-  { heading:"rumpus", ids:["19"] },
-  { heading:"garage", ids:["20","21"] },
-  { heading:"study", ids:["22","23"] },
-  { heading:"courtyard", ids:["24"] },
-  { heading:"outdoor room", ids:["25"] },
-  { heading:"staircase", ids:["26"] },
-  { heading:"bathroom", ids:["27"] },
-  { heading:"beds 2, 3 & 4", ids:["28"] },
-  { heading:"upstairs hallway", ids:["29"] },
+  { heading:"kitchen",               ids:["01","02","03","04","05","06"] },
+  { heading:"sitting / cosy",        ids:["07","08","09","10","11"] },
+  { heading:"study / dining room",   ids:["12","13","14","15","16"] },
+  { heading:"bathroom",              ids:["17","18","19","20","21"] },
+  { heading:"ensuite & outdoor bath",ids:["22","23","24","25","26"] },
+  { heading:"main bed (bed 1)",      ids:["27","28","29","30","31"] },
+  { heading:"beds 2 & 3",            ids:["32","33","34","35","36"] },
+  { heading:"outdoor room",          ids:["37","38","39","40","41"] },
 ];
 
 const STATUS = {
@@ -78,6 +177,7 @@ function newId(items) {
   const nums=items.map(i=>parseInt(i.id)).filter(n=>!isNaN(n));
   return String(Math.max(0,...nums)+1).padStart(2,"0");
 }
+
 function autoResize(el){ el.style.height="auto"; el.style.height=el.scrollHeight+"px"; }
 function useWindowWidth(){
   const [w,setW]=useState(typeof window!=="undefined"?window.innerWidth:800);
@@ -159,7 +259,7 @@ function ThreadBlock({ thread, threadIdx, itemId, onUpdate, onAddLine, onDeleteL
                   onChange={e=>{ onUpdate(threadIdx,li,e.target.value); autoResize(e.target); }}
                   onFocus={e=>{ e.target.style.borderBottomColor=C.lightSage; autoResize(e.target); }}
                   onBlur={e=>e.target.style.borderBottomColor="transparent"}
-                  rows={1}
+                  rows={2}
                   style={{ flex:1,background:"transparent",border:"none",borderBottom:"1px solid transparent",fontFamily:"'Jost',sans-serif",fontWeight:300,fontSize:isMobile?"0.9rem":"0.83rem",lineHeight:1.65,color:C.olive,padding:"5px 4px",resize:"none",outline:"none",overflow:"hidden" }}
                 />
                 <button onClick={()=>onDeleteLine(threadIdx,li)}
@@ -176,8 +276,9 @@ function ThreadBlock({ thread, threadIdx, itemId, onUpdate, onAddLine, onDeleteL
   );
 }
 
-function FeedbackCard({ item, status, onStatusChange, onUpdateThreads, visible, isMobile }){
+function FeedbackCard({ item, status, onStatusChange, onUpdateThreads, onDeleteItem, visible, isMobile }){
   if(!visible) return null;
+  const [confirmDelete,setConfirmDelete]=useState(false);
   function handleLineUpdate(ti,li,val){ onUpdateThreads(item.threads.map((t,i)=>i===ti?{...t,lines:t.lines.map((l,j)=>j===li?val:l)}:t)); }
   function handleAddLine(ti)         { onUpdateThreads(item.threads.map((t,i)=>i===ti?{...t,lines:[...t.lines,""]}:t)); }
   function handleDeleteLine(ti,li)   { onUpdateThreads(item.threads.map((t,i)=>i===ti?{...t,lines:t.lines.filter((_,j)=>j!==li)}:t).filter(t=>t.lines.length>0)); }
@@ -203,7 +304,7 @@ function FeedbackCard({ item, status, onStatusChange, onUpdateThreads, visible, 
           </div>
         ):(
           <div style={{ display:"flex",alignItems:"stretch",height:"100%" }}>
-            <div style={{ fontFamily:"'DM Mono',monospace",fontSize:"0.60rem",color:C.lightSage,letterSpacing:"0.1em",display:"flex",alignItems:"center",paddingRight:14,flexShrink:0,borderRight:`1px solid rgba(255,255,255,0.1)` }}>{item.id}</div>
+            <div style={{ fontFamily:"'DM Mono',monospace",fontSize:"0.60rem",color:C.lightSage,letterSpacing:"0.1em",display:"flex",alignItems:"center",paddingRight:14,paddingLeft:16,flexShrink:0,borderRight:`1px solid rgba(255,255,255,0.1)` }}>{item.id}</div>
             <div style={{ fontFamily:"'Jost',sans-serif",fontSize:"0.86rem",fontWeight:300,color:C.cream,flex:1,display:"flex",alignItems:"center",padding:"0 16px" }}>{item.room} — {item.topic}</div>
             <div style={{ display:"flex",alignItems:"center",borderLeft:`1px solid rgba(255,255,255,0.1)` }}>
               {Object.entries(STATUS).map(([key,cfg])=>{ const active=status===key;
@@ -223,6 +324,21 @@ function FeedbackCard({ item, status, onStatusChange, onUpdateThreads, visible, 
         {["client","leaven"].map(author=>{ const cfg=THREAD_CFG[author];
           return <button key={author} onClick={()=>handleAddThread(author)} style={{ fontFamily:"'DM Mono',monospace",fontSize:"0.62rem",letterSpacing:"0.06em",padding:isMobile?"6px 14px":"4px 12px",borderRadius:"2px",border:`1px solid ${cfg.bg}`,background:cfg.bg,color:cfg.fg,cursor:"pointer",minHeight:isMobile?36:"auto" }}>+ {author}</button>;
         })}
+        <div style={{ marginLeft:"auto",display:"flex",alignItems:"center",gap:6 }}>
+          {confirmDelete?(
+            <>
+              <span style={{ fontFamily:"'DM Mono',monospace",fontSize:"0.58rem",color:C.openFg,letterSpacing:"0.04em" }}>delete this item?</span>
+              <button onClick={onDeleteItem} style={{ fontFamily:"'DM Mono',monospace",fontSize:"0.60rem",padding:isMobile?"5px 10px":"3px 10px",borderRadius:"2px",border:`1px solid ${C.openFg}`,background:C.openFg,color:C.white,cursor:"pointer",minHeight:isMobile?32:"auto" }}>yes, delete</button>
+              <button onClick={()=>setConfirmDelete(false)} style={{ fontFamily:"'DM Mono',monospace",fontSize:"0.60rem",padding:isMobile?"5px 10px":"3px 10px",borderRadius:"2px",border:`1px solid ${C.creamDeep}`,background:"transparent",color:C.oliveLight,cursor:"pointer",minHeight:isMobile?32:"auto" }}>cancel</button>
+            </>
+          ):(
+            <button onClick={()=>setConfirmDelete(true)}
+              style={{ fontFamily:"'DM Mono',monospace",fontSize:"0.60rem",letterSpacing:"0.04em",padding:isMobile?"5px 10px":"3px 10px",borderRadius:"2px",border:`1px solid ${C.creamDeep}`,background:"transparent",color:C.oliveLight,cursor:"pointer",minHeight:isMobile?32:"auto" }}
+              onMouseEnter={e=>{ e.currentTarget.style.borderColor=C.openFg; e.currentTarget.style.color=C.openFg; }}
+              onMouseLeave={e=>{ e.currentTarget.style.borderColor=C.creamDeep; e.currentTarget.style.color=C.oliveLight; }}
+            >delete item</button>
+          )}
+        </div>
       </div>
     </div>
   );
@@ -244,7 +360,7 @@ function Explainer({ isMobile }){
         <div style={{ display:"flex",alignItems:"center",gap:10,textAlign:"left" }}>
           <span style={{ fontSize:"1rem",flexShrink:0 }}>👋</span>
           <div>
-            <div style={{ fontFamily:"'DM Serif Display',serif",fontSize:isMobile?"0.95rem":"1rem",color:C.darkGreen }}>welcome to your feedback register</div>
+            <div style={{ fontFamily:"'DM Serif Display',serif",fontSize:isMobile?"0.95rem":"1rem",color:C.darkGreen }}>welcome, Jeremy & Hannah</div>
             <div style={{ fontFamily:"'Jost',sans-serif",fontWeight:300,fontSize:"0.76rem",color:C.oliveLight,marginTop:2 }}>{open?"tap to hide this guide":"tap to show how to use this page"}</div>
           </div>
         </div>
@@ -254,7 +370,7 @@ function Explainer({ isMobile }){
         <div style={{ borderTop:`1px solid ${C.creamMid}` }}>
           <div style={{ padding:isMobile?"16px 16px 4px":"20px 22px 4px" }}>
             <p style={{ fontFamily:"'Jost',sans-serif",fontWeight:300,fontSize:"0.86rem",lineHeight:1.75,color:C.olive }}>
-              This page is a shared record of all the feedback and decisions made during the design of your home. Anything either of us writes here is immediately visible to the other. There's nothing to install, no account needed, and nothing to save. Just read, tap, and type.
+              This page is a shared record of all the feedback and decisions made during the design of your home at 72 Henry St, Merewether. Anything either of us writes here is immediately visible to the other. There's nothing to install, no account needed, and nothing to save. Just read, tap, and type.
             </p>
           </div>
           <div style={{ padding:isMobile?"12px 16px 16px":"16px 22px 20px",display:"grid",gridTemplateColumns:isMobile?"1fr":"1fr 1fr",gap:isMobile?0:"0 32px" }}>
@@ -273,7 +389,7 @@ function Explainer({ isMobile }){
           <div style={{ background:C.creamMid,borderTop:`1px solid ${C.creamDeep}`,padding:isMobile?"12px 16px":"12px 22px",display:"flex",alignItems:"flex-start",gap:8 }}>
             <span style={{ fontSize:"0.85rem",flexShrink:0,marginTop:1 }}>💡</span>
             <p style={{ fontFamily:"'Jost',sans-serif",fontWeight:300,fontSize:"0.77rem",color:C.oliveLight,lineHeight:1.6 }}>
-              <strong style={{ color:C.olive,fontWeight:500 }}>Not sure about something?</strong> You can't break anything — all edits save automatically and James can restore a previous version if needed. If you'd prefer to send feedback by email instead, that's completely fine too.
+              If you're unsure about something or want to flag a concern, just add a comment — we'll pick it up and respond. This register is a living document and will grow as the project develops.
             </p>
           </div>
         </div>
@@ -343,6 +459,7 @@ export default function App(){
   const [loading,setLoading]=useState(true);
   const [showModal,setShowModal]=useState(false);
   const [summaryOpen,setSummaryOpen]=useState(true);
+  const [resolvedOpen,setResolvedOpen]=useState(false);
   const saveTimer=useRef(null); const pending=useRef(null);
 
   useEffect(()=>{
@@ -353,6 +470,12 @@ export default function App(){
     })();
   },[]);
 
+  useEffect(()=>{
+    if(loading) return;
+    const t=setTimeout(()=>{ document.querySelectorAll("textarea").forEach(el=>autoResize(el)); },100);
+    return ()=>clearTimeout(t);
+  },[loading]);
+
   const scheduleSave=useCallback((data)=>{
     pending.current=data; setSaveStatus("saving"); clearTimeout(saveTimer.current);
     saveTimer.current=setTimeout(async()=>{ await saveRegister(pending.current); setSaveStatus("saved"); setTimeout(()=>setSaveStatus("idle"),2000); },800);
@@ -361,13 +484,20 @@ export default function App(){
   function persist(i,sec,st){ scheduleSave({items:i,sections:sec,statuses:st}); }
   function setStatus(id,val){ const next={...statuses,[id]:val}; setStatuses(next); persist(items,sections,next); }
   function updateThreads(id,threads){ const next=items.map(i=>i.id===id?{...i,threads}:i); setItems(next); persist(next,sections,statuses); }
+  function deleteItem(id){
+    const nextItems=items.filter(i=>i.id!==id);
+    const nextSections=sections.map(s=>({...s,ids:s.ids.filter(i=>i!==id)})).filter(s=>s.ids.length>0);
+    const nextStatuses={...statuses}; delete nextStatuses[id];
+    setItems(nextItems); setSections(nextSections); setStatuses(nextStatuses);
+    persist(nextItems,nextSections,nextStatuses);
+  }
   function addItem({room,topic,author,firstLine}){
     const id=newId(items);
     const newItem={id,room,topic,threads:[{author,lines:firstLine?[firstLine]:[""],images:[]}]};
     const nextItems=[...items,newItem]; const nextStatuses={...statuses,[id]:"open"};
     let nextSections=sections.map(s=>s.heading===room?{...s,ids:[...s.ids,id]}:s);
     if(!nextSections.find(s=>s.heading===room))nextSections=[...nextSections,{heading:room,ids:[id]}];
-    setItems(nextItems);setSections(nextSections);setStatuses(nextStatuses);
+    setItems(nextItems); setSections(nextSections); setStatuses(nextStatuses);
     persist(nextItems,nextSections,nextStatuses);
     setTimeout(()=>document.getElementById(`card-${id}`)?.scrollIntoView({behavior:"smooth",block:"start"}),100);
   }
@@ -390,8 +520,8 @@ export default function App(){
             <div>
               <div style={{ fontFamily:"'DM Serif Display',serif",fontSize:"1.5rem",color:C.cream,lineHeight:1,marginBottom:3 }}>leaven</div>
               <div style={{ fontFamily:"'DM Mono',monospace",fontSize:"0.62rem",color:C.lightSage,letterSpacing:"0.07em",marginBottom:10 }}>an architecture practice by james ellis</div>
-              <div style={{ fontFamily:"'DM Serif Display',serif",fontStyle:"italic",fontSize:"0.9rem",color:C.cream,lineHeight:1.3 }}>construction documentation feedback register</div>
-              <div style={{ fontFamily:"'DM Mono',monospace",fontSize:"0.60rem",color:C.lightSage,letterSpacing:"0.05em",marginTop:3 }}>A908 — 15 Ajax Avenue, Nelson Bay</div>
+              <div style={{ fontFamily:"'DM Serif Display',serif",fontStyle:"italic",fontSize:"0.9rem",color:C.cream,lineHeight:1.3 }}>design feedback register</div>
+              <div style={{ fontFamily:"'DM Mono',monospace",fontSize:"0.60rem",color:C.lightSage,letterSpacing:"0.05em",marginTop:3 }}>72 Henry St, Merewether — Jeremy Amann & Hannah Robinson</div>
             </div>
           ):(
             <div style={{ display:"flex",alignItems:"flex-end",justifyContent:"space-between" }}>
@@ -400,8 +530,8 @@ export default function App(){
                 <div style={{ fontFamily:"'DM Mono',monospace",fontSize:"0.66rem",color:C.lightSage,letterSpacing:"0.07em" }}>an architecture practice by james ellis</div>
               </div>
               <div style={{ textAlign:"right" }}>
-                <div style={{ fontFamily:"'DM Serif Display',serif",fontStyle:"italic",fontSize:"1rem",color:C.cream,lineHeight:1.2 }}>construction documentation feedback register</div>
-                <div style={{ fontFamily:"'DM Mono',monospace",fontSize:"0.63rem",color:C.lightSage,letterSpacing:"0.05em",marginTop:4 }}>A908 — 15 Ajax Avenue, Nelson Bay — Built by Eli</div>
+                <div style={{ fontFamily:"'DM Serif Display',serif",fontStyle:"italic",fontSize:"1rem",color:C.cream,lineHeight:1.2 }}>design feedback register</div>
+                <div style={{ fontFamily:"'DM Mono',monospace",fontSize:"0.63rem",color:C.lightSage,letterSpacing:"0.05em",marginTop:4 }}>72 Henry St, Merewether — Jeremy Amann & Hannah Robinson</div>
               </div>
             </div>
           )}
@@ -515,19 +645,72 @@ export default function App(){
         <div style={{ fontFamily:"'DM Serif Display',serif",fontSize:isMobile?"1.25rem":"1.4rem",color:C.darkGreen,marginBottom:12 }}>feedback detail</div>
         <div style={{ height:2,background:`linear-gradient(to right,${C.lightSage},transparent)`,marginBottom:28 }} />
 
-        {sections.map(section=>{ const visible=section.ids.filter(id=>filter==="all"||(statuses[id]||"open")===filter); if(!visible.length) return null;
+        {sections.map(section=>{
+          const active=section.ids.filter(id=>{
+            const st=statuses[id]||"open";
+            if(st==="resolved") return false;
+            return filter==="all"||st===filter;
+          });
+          if(!active.length) return null;
           return (
             <div key={section.heading}>
               <div style={{ fontFamily:"'DM Serif Display',serif",fontSize:isMobile?"1.1rem":"1.2rem",color:C.darkGreen,marginBottom:10,marginTop:36,paddingBottom:8,borderBottom:`2px solid ${C.sage}`,display:"flex",alignItems:"baseline",gap:10 }}>
                 {section.heading}
-                <span style={{ fontFamily:"'DM Mono',monospace",fontSize:"0.58rem",color:C.lightSage,letterSpacing:"0.08em" }}>{visible.length} item{visible.length>1?"s":""}</span>
+                <span style={{ fontFamily:"'DM Mono',monospace",fontSize:"0.58rem",color:C.lightSage,letterSpacing:"0.08em" }}>{active.length} item{active.length>1?"s":""}</span>
               </div>
-              {section.ids.map(id=>{ const item=items.find(i=>i.id===id); if(!item) return null;
-                return <FeedbackCard key={id} item={item} status={statuses[id]||"open"} onStatusChange={val=>setStatus(id,val)} onUpdateThreads={threads=>updateThreads(id,threads)} visible={filter==="all"||(statuses[id]||"open")===filter} isMobile={isMobile} />;
+              {section.ids.map(id=>{
+                const item=items.find(i=>i.id===id); if(!item) return null;
+                const st=statuses[id]||"open";
+                if(st==="resolved") return null;
+                const show=filter==="all"||st===filter;
+                return <FeedbackCard key={id} item={item} status={st} onStatusChange={val=>setStatus(id,val)} onUpdateThreads={threads=>updateThreads(id,threads)} onDeleteItem={()=>deleteItem(id)} visible={show} isMobile={isMobile} />;
               })}
             </div>
           );
         })}
+
+        {/* Resolved items section */}
+        {(()=>{
+          const resolvedIds=items.filter(i=>(statuses[i.id]||"open")==="resolved").map(i=>i.id);
+          if(!resolvedIds.length) return null;
+          const resolvedByRoom=sections.map(s=>({
+            heading:s.heading,
+            ids:s.ids.filter(id=>resolvedIds.includes(id))
+          })).filter(s=>s.ids.length>0);
+          return (
+            <div style={{ marginTop:48 }}>
+              <button onClick={()=>setResolvedOpen(o=>!o)}
+                style={{ width:"100%",background:"none",border:"none",padding:0,cursor:"pointer",display:"flex",alignItems:"baseline",justifyContent:"space-between",marginBottom:resolvedOpen?12:0 }}>
+                <div style={{ display:"flex",alignItems:"baseline",gap:10,flexWrap:"wrap" }}>
+                  <div style={{ fontFamily:"'DM Serif Display',serif",fontSize:isMobile?"1.25rem":"1.4rem",color:C.doneFg }}>resolved items</div>
+                  <span style={{ fontFamily:"'DM Mono',monospace",fontSize:"0.60rem",color:C.lightSage,letterSpacing:"0.08em" }}>{resolvedIds.length} item{resolvedIds.length>1?"s":""}</span>
+                </div>
+                <div style={{ display:"flex",alignItems:"center",gap:6,flexShrink:0,marginLeft:12 }}>
+                  <span style={{ fontFamily:"'DM Mono',monospace",fontSize:"0.60rem",color:C.oliveLight }}>{resolvedOpen?"collapse":"expand"}</span>
+                  <span style={{ fontFamily:"'DM Mono',monospace",fontSize:"0.7rem",color:C.lightSage,display:"inline-block",transition:"transform 0.2s",transform:resolvedOpen?"rotate(180deg)":"rotate(0deg)" }}>▾</span>
+                </div>
+              </button>
+              <div style={{ height:2,background:`linear-gradient(to right,${C.doneFg},transparent)`,marginBottom:resolvedOpen?16:0,opacity:0.5 }} />
+              {resolvedOpen&&(
+                <div>
+                  {!isMobile&&<p style={{ fontFamily:"'Jost',sans-serif",fontWeight:300,fontSize:"0.78rem",color:C.oliveLight,marginBottom:20,lineHeight:1.6 }}>These items have been marked as resolved. You can reopen any of them by selecting a different status from within the card.</p>}
+                  {resolvedByRoom.map(section=>(
+                    <div key={section.heading}>
+                      <div style={{ fontFamily:"'DM Serif Display',serif",fontSize:isMobile?"1rem":"1.1rem",color:C.doneFg,marginBottom:8,marginTop:28,paddingBottom:6,borderBottom:`1px solid ${C.doneBg}`,display:"flex",alignItems:"baseline",gap:10,opacity:0.85 }}>
+                        {section.heading}
+                        <span style={{ fontFamily:"'DM Mono',monospace",fontSize:"0.56rem",color:C.lightSage,letterSpacing:"0.08em" }}>{section.ids.length} item{section.ids.length>1?"s":""}</span>
+                      </div>
+                      {section.ids.map(id=>{
+                        const item=items.find(i=>i.id===id); if(!item) return null;
+                        return <FeedbackCard key={id} item={item} status="resolved" onStatusChange={val=>setStatus(id,val)} onUpdateThreads={threads=>updateThreads(id,threads)} onDeleteItem={()=>deleteItem(id)} visible={true} isMobile={isMobile} />;
+                      })}
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
+          );
+        })()}
 
         {/* Footer */}
         <div style={{ marginTop:48,paddingTop:16,borderTop:`1px solid ${C.creamDeep}`,fontFamily:"'DM Mono',monospace",fontSize:"0.60rem",color:C.oliveLight,letterSpacing:"0.05em" }}>
